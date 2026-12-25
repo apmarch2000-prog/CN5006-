@@ -50,7 +50,7 @@ npm install express mongoose
 node index.js
 ```
 Put your own MongoDB Atlas connection string in the MONGO_URI line of
-index.js first. Then open http://localhost:5000 in the browser.
+index.js first. Then open http://localhost:5001 in the browser.
 
 ## Reflection (about 170 words)
 In this lab I learned how Express.js is used to make a REST API. A route

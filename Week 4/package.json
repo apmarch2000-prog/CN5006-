@@ -1,0 +1,12 @@
+{
+  "name": "week4-mongoose",
+  "version": "1.0.0",
+  "description": "Week 4 - Mongoose lab",
+  "main": "Week4Lab.js",
+  "scripts": {
+    "start": "node Week4Lab.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.5.1"
+  }
+}

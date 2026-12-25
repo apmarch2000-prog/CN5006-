@@ -3,7 +3,7 @@
 // It builds on the Week 4 Mongoose functions in Week4Lab.js.
 //
 // Run: npm install express mongoose   then   node index.js
-// Server runs on http://localhost:5000
+// Server runs on http://localhost:5001
 
 const express = require('express');
 const fs = require('fs');
@@ -114,7 +114,7 @@ const {
 
 // Put your own MongoDB Atlas connection string here.
 //const MONGO_URI = 'mongodb://localhost:27017/Week8';
-const MONGO_URI = 'mongodb+srv://<username>:<password>@<cluster-url>/Employee';
+const MONGO_URI = 'mongodb+srv://apmarch2000_db_user:admin@cluster0.scouust.mongodb.net/Employee';
 
 mongoose.connect(MONGO_URI)
     .then(() => console.log('Connected to MongoDB'))
@@ -214,7 +214,7 @@ app.delete('/deleteMany', async (req, res) => {
 });
 
 // Start server
-const PORT = 5000;
+const PORT = 5001;
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
 });
