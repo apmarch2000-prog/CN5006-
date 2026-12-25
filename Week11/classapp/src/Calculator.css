@@ -1,0 +1,26 @@
+/* Week 11 calculator styles */
+.Calculator {
+  width: 260px;
+  margin: 20px auto;
+  padding: 12px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.screen-row input {
+  width: 95%;
+  height: 40px;
+  font-size: 20px;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.ButtonStyle {
+  width: 52px;
+  height: 44px;
+  margin: 3px;
+  font-size: 16px;
+  cursor: pointer;
+}
