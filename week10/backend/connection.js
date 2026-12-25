@@ -1,6 +1,6 @@
 import mongoose from 'mongoose'; 
 console.log(` Mongoose installed version: ${mongoose.version}`); 
-const MONG_URI = process.env.MONG_URI || 'mongodb+srv://apmarch2000_db_user:admin@cluster0.scouust.mongodb.net/'; 
+const MONG_URI = process.env.MONG_URI || 'mongodb+srv://apmarch2000_db_user:<YOUR_PASSWORD>@cluster0.scouust.mongodb.net/'; 
 async function connectDB() { 
   try { 
     await mongoose.connect(MONG_URI); 

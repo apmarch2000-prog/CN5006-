@@ -12,7 +12,7 @@
 const mongoose = require('mongoose');
 
 //const MONGO_URI = 'mongodb://localhost:27017/Week8';
-const MONGO_URI = 'mongodb+srv://apmarch2000_db_user:admin@cluster0.scouust.mongodb.net/Employee';
+const MONGO_URI = 'mongodb+srv://apmarch2000_db_user:<YOUR_PASSWORD>@cluster0.scouust.mongodb.net/Employee';
 
 const PersonSchema = new mongoose.Schema({
     name: {

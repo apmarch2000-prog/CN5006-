@@ -11,7 +11,7 @@ app.use(express.json());
 
 // MongoDB Connection
 // Replace this with your own MongoDB Atlas connection string.
-const MONGO_URI = "mongodb+srv://apmarch2000_db_user:admin@cluster0.scouust.mongodb.net/Week9DB";
+const MONGO_URI = "mongodb+srv://apmarch2000_db_user:<YOUR_PASSWORD>@cluster0.scouust.mongodb.net/Week9DB";
 
 mongoose
   .connect(MONGO_URI)
