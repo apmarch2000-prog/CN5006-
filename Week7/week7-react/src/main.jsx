@@ -11,7 +11,7 @@ import DiscountCalculator from './DiscountCalculator.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <App /> */}
-    <Welcome name="James" />
+    <Welcome name="Anil" />
     <hr />
     <Product productName="Laptop" price={800} />
     <hr />

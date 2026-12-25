@@ -9,7 +9,7 @@ import DiscountCalculator from "./DiscountCalculator.jsx";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     {/* <App/> */}
-    <Welcome name="James" />
+    <Welcome name="Anil" />
     <Product productName="Laptop" price={800} />
     <DiscountCalculator productName="Laptop" price={800} />
   </StrictMode>

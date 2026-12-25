@@ -9,6 +9,6 @@ import Welcome from './MyApp.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <App /> */}
-    <Welcome name="James" />
+    <Welcome name="Anil" />
   </StrictMode>
 )
