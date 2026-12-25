@@ -4,7 +4,7 @@ function EmployeeList() {
   const [employees, setEmployees] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/persons")
+    fetch("http://localhost:5001/api/persons")
       .then((response) => response.json())
       .then((data) => setEmployees(data))
       .catch((error) => console.error(error));

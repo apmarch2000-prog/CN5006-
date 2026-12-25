@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 const app = express();
-const PORT = 5000;
+const PORT = 5001;
 
 // Middleware
 app.use(cors());
@@ -11,7 +11,7 @@ app.use(express.json());
 
 // MongoDB Connection
 // Replace this with your own MongoDB Atlas connection string.
-const MONGO_URI = "mongodb+srv://<username>:<password>@<cluster-url>/<dbname>";
+const MONGO_URI = "mongodb+srv://apmarch2000_db_user:admin@cluster0.scouust.mongodb.net/Week9DB";
 
 mongoose
   .connect(MONGO_URI)

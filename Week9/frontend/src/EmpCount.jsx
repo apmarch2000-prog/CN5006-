@@ -8,7 +8,7 @@ function EmpCount() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/persons/count")
+    fetch("http://localhost:5001/api/persons/count")
       .then((response) => response.json())
       .then((data) => setCount(data.totalDocuments))
       .catch((err) => {
